@@ -1,0 +1,75 @@
+<view class="index-page">
+  <view class="hero">
+    <view class="hero-glow hero-glow-a"></view>
+    <view class="hero-glow hero-glow-b"></view>
+    <view class="orbit orbit-one"></view>
+    <view class="orbit orbit-two"></view>
+
+    <view class="brand-row">
+      <view class="logo-shell">
+        <image src="/images/logo.jpg" mode="aspectFit" class="logo-img"></image>
+      </view>
+      <view class="brand-copy">
+        <view class="brand-kicker">SMART POWER NETWORK</view>
+        <view class="project-name">卓越恒升科技</view>
+      </view>
+    </view>
+
+    <view class="hero-title">共享充电宝租借</view>
+    <view class="hero-desc">以智能机柜、实时运维和多场景点位覆盖，为出行用户提供便捷稳定的移动充电服务。</view>
+
+    <view class="signal-row">
+      <view class="signal-pill"><text class="signal-dot"></text>设备在线监测</view>
+      <view class="signal-pill"><text class="signal-dot"></text>快速租借归还</view>
+    </view>
+
+    <view class="btn hero-btn" bindtap="goRent">立即租借充电宝</view>
+  </view>
+
+  <view class="stats-grid">
+    <view class="stat-card">
+      <view class="stat-num">24h</view>
+      <view class="stat-label">全天候服务</view>
+    </view>
+    <view class="stat-card">
+      <view class="stat-num">0</view>
+      <view class="stat-label">商家投放门槛</view>
+    </view>
+    <view class="stat-card">
+      <view class="stat-num">多场景</view>
+      <view class="stat-label">高频点位覆盖</view>
+    </view>
+  </view>
+
+  <view class="section tech-card">
+    <view class="card-index">01</view>
+    <view class="title">项目简介</view>
+    <view class="desc">
+      本项目提供共享充电宝租借服务，设备安全合规、充电快速，支持个人租借、企业合作、点位投放等多种服务模式，为用户解决出行充电难题，为合作商家带来额外收益。
+    </view>
+  </view>
+
+  <view class="section tech-card">
+    <view class="card-index">02</view>
+    <view class="title">合作模式</view>
+    <view class="desc">
+      采用“商家免费入驻、设备免费投放、收益按比例分成”的合作模式，零门槛、零投入，商家只需提供闲置点位，即可享受稳定收益，我们负责设备维护、运营推广等全部事宜。
+    </view>
+  </view>
+
+  <view class="section tech-card">
+    <view class="card-index">03</view>
+    <view class="title">机柜点位</view>
+    <view class="desc">
+      机柜点位已覆盖全国各大城市，涵盖商场、餐厅、酒店、KTV、酒吧、医院、车站、写字楼等各类高流量场所，布局合理，方便用户随时租借。
+    </view>
+  </view>
+
+  <view class="footer text-center">
+    <text bindtap="goAbout" class="footer-link">关于我们</text>
+    <text class="footer-split">·</text>
+    <text bindtap="goContact" class="footer-link">联系我们</text>
+    <text class="footer-split">·</text>
+    <text bindtap="goPrivacy" class="footer-link">隐私政策</text>
+  </view>
+</view>

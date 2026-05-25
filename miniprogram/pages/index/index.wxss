@@ -1,0 +1,239 @@
+.index-page {
+  min-height: 100vh;
+  padding: 28rpx 28rpx 56rpx;
+  box-sizing: border-box;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 10%, rgba(35, 230, 195, 0.28), transparent 34%),
+    radial-gradient(circle at 92% 4%, rgba(27, 167, 255, 0.22), transparent 28%),
+    linear-gradient(180deg, rgba(13, 42, 70, 0.94) 0%, rgba(7, 17, 31, 0.98) 48%, #050b14 100%);
+}
+
+.hero {
+  position: relative;
+  padding: 38rpx 34rpx 36rpx;
+  border: 1rpx solid rgba(117, 214, 255, 0.22);
+  border-radius: 36rpx;
+  background: linear-gradient(152deg, rgba(16, 46, 76, 0.96), rgba(7, 17, 31, 0.84));
+  box-shadow: 0 28rpx 80rpx rgba(0, 0, 0, 0.28), inset 0 1rpx 0 rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 999rpx;
+  filter: blur(2rpx);
+}
+
+.hero-glow-a {
+  width: 280rpx;
+  height: 280rpx;
+  right: -90rpx;
+  top: -70rpx;
+  background: rgba(35, 230, 195, 0.18);
+}
+
+.hero-glow-b {
+  width: 220rpx;
+  height: 220rpx;
+  left: -110rpx;
+  bottom: 20rpx;
+  background: rgba(27, 167, 255, 0.16);
+}
+
+.orbit {
+  position: absolute;
+  border: 1rpx solid rgba(117, 214, 255, 0.16);
+  border-radius: 999rpx;
+}
+
+.orbit-one {
+  width: 360rpx;
+  height: 360rpx;
+  right: -140rpx;
+  top: 28rpx;
+}
+
+.orbit-two {
+  width: 220rpx;
+  height: 220rpx;
+  right: -66rpx;
+  top: 98rpx;
+}
+
+.brand-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 22rpx;
+}
+
+.logo-shell {
+  width: 160rpx;
+  height: 144rpx;
+  padding: 10rpx;
+  border: 1rpx solid rgba(117, 214, 255, 0.35);
+  border-radius: 28rpx;
+  background: rgba(229, 249, 255, 0.08);
+  box-shadow: 0 0 36rpx rgba(35, 230, 195, 0.18);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.logo-img {
+  width: 140rpx;
+  height: 124rpx;
+  border-radius: 18rpx;
+  display: block;
+}
+
+.brand-copy {
+  flex: 1;
+}
+
+.brand-kicker {
+  font-size: 20rpx;
+  color: #59dfff;
+  letter-spacing: 2rpx;
+  margin-bottom: 8rpx;
+}
+
+.project-name {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #f5fbff;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 1;
+  margin-top: 54rpx;
+  font-size: 58rpx;
+  line-height: 1.12;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.hero-desc {
+  position: relative;
+  z-index: 1;
+  margin-top: 22rpx;
+  max-width: 640rpx;
+  font-size: 28rpx;
+  line-height: 1.75;
+  color: #b8cde0;
+}
+
+.signal-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-top: 30rpx;
+}
+
+.signal-pill {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  padding: 12rpx 18rpx;
+  border: 1rpx solid rgba(117, 214, 255, 0.2);
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.06);
+  color: #d8efff;
+  font-size: 22rpx;
+}
+
+.signal-dot {
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 999rpx;
+  background: #23e6c3;
+  box-shadow: 0 0 18rpx rgba(35, 230, 195, 0.75);
+}
+
+.hero-btn {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin: 24rpx 0;
+}
+
+.stat-card {
+  min-height: 118rpx;
+  padding: 22rpx 12rpx;
+  border: 1rpx solid rgba(117, 214, 255, 0.16);
+  border-radius: 24rpx;
+  text-align: center;
+  background: rgba(11, 30, 51, 0.76);
+  box-sizing: border-box;
+}
+
+.stat-num {
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #23e6c3;
+}
+
+.stat-label {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #9eb4c9;
+}
+
+.section {
+  position: relative;
+  border-radius: 28rpx;
+  padding: 34rpx 32rpx 30rpx;
+  margin-bottom: 22rpx;
+  border: 1rpx solid rgba(117, 214, 255, 0.18);
+  background: rgba(11, 30, 51, 0.78);
+  box-shadow: 0 18rpx 54rpx rgba(0, 0, 0, 0.18), inset 0 1rpx 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  width: 8rpx;
+  height: 76rpx;
+  left: 0;
+  top: 34rpx;
+  border-radius: 0 999rpx 999rpx 0;
+  background: linear-gradient(180deg, #23e6c3, #1ba7ff);
+}
+
+.card-index {
+  position: absolute;
+  right: 28rpx;
+  top: 24rpx;
+  font-size: 42rpx;
+  font-weight: 800;
+  color: rgba(117, 214, 255, 0.13);
+}
+
+.footer {
+  font-size: 24rpx;
+  color: #7e94aa;
+  margin-top: 42rpx;
+  padding-bottom: 30rpx;
+}
+
+.footer-link {
+  margin: 0 10rpx;
+  color: #59dfff;
+  text-decoration: none;
+}
+
+.footer-split {
+  margin: 0 5rpx;
+  color: rgba(117, 214, 255, 0.26);
+}

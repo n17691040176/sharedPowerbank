@@ -1,0 +1,27 @@
+<view class="container">
+	<view class="title">隐私政策</view>
+	<view class="desc">欢迎使用本共享充电宝租借小程序（以下简称“本小程序”），本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的个人信息，以及您享有的相关权利。使用本小程序，即表示您同意本隐私政策的全部内容。</view>
+
+	<view class="title" style="font-size:30rpx;margin-top:40rpx;">一、信息收集范围</view>
+	<view class="desc">1. 地理位置信息：为了向您推荐附近的充电宝机柜，我们会在您授权后，收集您的地理位置信息（仅在使用相关功能时获取，不主动存储）。</view>
+	<view class="desc">2. 设备信息：为了保障小程序正常运行，我们会收集您的设备型号、系统版本等基础设备信息，用于故障排查和功能优化。</view>
+	<view class="desc">3. 使用记录：我们会记录您的租借、归还记录，用于提供订单查询、账单核对等服务，不收集与服务无关的其他使用记录。</view>
+
+	<view class="title" style="font-size:30rpx;margin-top:40rpx;">二、信息使用方式</view>
+	<view class="desc">1. 我们收集的个人信息，仅用于为您提供共享充电宝租借服务、优化服务体验、排查故障和处理投诉反馈。</view>
+	<view class="desc">2. 我们不会将您的个人信息出售、出租、泄露给任何第三方，除非获得您的明确授权或法律规定的情形。</view>
+
+	<view class="title" style="font-size:30rpx;margin-top:40rpx;">三、信息保护措施</view>
+	<view class="desc">1. 我们采用加密技术对您的个人信息进行保护，防止信息泄露、篡改和丢失。</view>
+	<view class="desc">2. 我们严格限制访问个人信息的人员范围，仅授权相关工作人员在履行职责时访问，且建立了完善的访问记录和管控机制。</view>
+
+	<view class="title" style="font-size:30rpx;margin-top:40rpx;">四、您的权利</view>
+	<view class="desc">1. 您可以随时在小程序中查看、修改自己的相关信息，也可以申请注销账号，注销后我们将删除您的所有个人信息（法律法规要求保留的除外）。</view>
+	<view class="desc">2. 您可以随时取消对地理位置等信息的授权，取消后我们将不再收集相关信息，但可能会影响部分功能的正常使用。</view>
+
+	<view class="title" style="font-size:30rpx;margin-top:40rpx;">五、政策更新</view>
+	<view class="desc">本隐私政策可能会根据法律法规更新或服务优化进行调整，更新后我们将在小程序首页进行公示，您继续使用本小程序即表示同意更新后的隐私政策。</view>
+
+	<view class="desc" style="margin-top:40rpx;">生效日期：2026年1月1日</view>
+	<view class="desc">发布单位：共享充电宝租借服务运营方</view>
+</view>

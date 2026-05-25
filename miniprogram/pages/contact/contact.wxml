@@ -1,0 +1,6 @@
+<view class="container">
+	<view class="title">联系我们</view>
+	<view class="desc">商务合作：欢迎商家、场地方与运营方联系，洽谈设备投放与收益分成合作。</view>
+	<view class="desc">用户服务：如遇租借、归还、扣费或设备异常问题，请通过官方客服渠道反馈。</view>
+	<view class="desc">投诉反馈：我们会认真处理您在使用过程中遇到的问题，并尽快给出处理结果。</view>
+</view>
